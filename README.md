@@ -1,5 +1,5 @@
 # 👋 Hi, I'm xiaordong  
-
+go to github.com/xiaordong see more~~🥹
 
 ## 🚀 About Meeeee~
 A CS undergrad tinkering with code — mostly around Go backend systems, AI agents, and web scraping.
